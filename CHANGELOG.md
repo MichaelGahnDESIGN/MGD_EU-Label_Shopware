@@ -3,6 +3,7 @@
 ## [2.5.5] - 2026-12-03
 
 - Icon, Banner und Hinweisfenster nur noch in Schwarz, Weiß und Rot.
+- Neuer MGD-Baukasten 1.22.1: einheitliche Seite mit neutralen Farben und besser sichtbarem Fokus.
 
 ## [2.5.4] - 2026-12-03
 
