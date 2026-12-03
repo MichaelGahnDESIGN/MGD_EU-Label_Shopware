@@ -8,12 +8,12 @@
 .mgd-eu-label-close { flex-shrink: 0; padding: .5rem .75rem; font: inherit; color: #171717; background: #fff; border: 1px solid #555; border-radius: .25rem; cursor: pointer; }
 .mgd-eu-label-dialog-content { padding: 1rem; font: 1rem/1.5 system-ui, sans-serif; }
 .mgd-eu-label-dialog-content img, .mgd-eu-label-inline img { display: block; max-width: 100%; width: 100%; height: auto; }
-.mgd-eu-label-dialog-content a { color: #174f91; text-decoration: underline; }
+.mgd-eu-label-dialog-content a { color: #171717; text-decoration: underline; }
 .mgd-eu-label-readable { margin-block: 1rem; }
 .mgd-eu-label-readable summary { cursor: pointer; }
 .mgd-eu-label-inline { margin-block: 1.5rem; max-width: 52rem; }
 .mgd-eu-label-placement { padding-block: .75rem; }
-.mgd-eu-label-close:focus-visible, .mgd-eu-label-dialog-content a:focus-visible, .mgd-eu-label-link:focus-visible, .mgd-eu-label-readable summary:focus-visible { outline: 3px solid #174f91; outline-offset: 3px; }
+.mgd-eu-label-close:focus-visible, .mgd-eu-label-dialog-content a:focus-visible, .mgd-eu-label-link:focus-visible, .mgd-eu-label-readable summary:focus-visible { outline: 3px solid #ce1517; outline-offset: 3px; }
 
 .mgd-eu-label-product-content { max-width: 52rem; margin-inline: auto; }
 .mgd-eu-label-product-content img { display: block; width: 100%; height: auto; }

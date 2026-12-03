@@ -3,10 +3,10 @@
 <p align="center"><img src="assets/banner.svg" alt="MGD EU Label Plugin für Shopware" width="100%"></p>
 <p align="center">
   <a href="https://github.com/MichaelGahnDESIGN/MGD_EU-Label_Shopware/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/MichaelGahnDESIGN/MGD_EU-Label_Shopware?label=Release"></a>
-  <img alt="Shopware 6.7" src="https://img.shields.io/badge/Shopware-6.7-189eff">
-  <img alt="PHP ab 8.2" src="https://img.shields.io/badge/PHP-ab%208.2-777bb4">
-  <img alt="GPL-2.0-or-later" src="https://img.shields.io/badge/Lizenz-GPL--2.0--or--later-blue">
-  <a href="https://Michael-Gahn.de"><img alt="Michael Gahn DESIGN" src="https://img.shields.io/badge/by-Michael%20Gahn%20DESIGN-cd1616"></a>
+  <img alt="Shopware 6.7" src="https://img.shields.io/badge/Shopware-6.7-222222">
+  <img alt="PHP ab 8.2" src="https://img.shields.io/badge/PHP-ab%208.2-444444">
+  <img alt="GPL-2.0-or-later" src="https://img.shields.io/badge/Lizenz-GPL--2.0--or--later-222222">
+  <a href="https://Michael-Gahn.de"><img alt="Michael Gahn DESIGN" src="https://img.shields.io/badge/by-Michael%20Gahn%20DESIGN-ce1517"></a>
 </p>
 <!-- /MGD-HEADER -->
 
