@@ -22,7 +22,7 @@ $check(str_contains($routes, '<import resource="../../Kit/Platform/Shopware/Reso
 $check(!str_contains($services, 'GitHubReleaseUpdater') && !str_contains($services, 'UpdateController') && !str_contains($services, 'UpdateTask'), 'alter Updater nicht mehr angemeldet');
 $check(!str_contains($routes, 'Controller/*Controller.php'), 'alter Update-Controller nicht mehr in den Routen');
 $check(str_contains($kitServices, '<argument>mgd-eu-label-shopware</argument>') && str_contains($kitServices, '<argument>MgdEuLabel</argument>') && str_contains($kitServices, '<argument>plugin-eu-label-shopware</argument>'), 'Produkt, technischer Name, Katalog-Kennung');
-$check((bool) preg_match('~<argument>false</argument>\s*</service>~', $kitServices), 'Lizenz aus');
+$check((bool) preg_match('~<argument>false</argument>\s*(<!--[^>]*-->\s*<call method="setOwnPro"><argument>false</argument></call>\s*)?</service>~', $kitServices), 'Lizenz aus');  // Kit 1.23: setOwnPro-Zeile erlaubt
 $check(str_contains($plugin, "ShopwareKit::forUninstall(\$uninstallContext, \$this->container->get(SystemConfigService::class), 'mgd-eu-label-shopware')?->uninstall(\$uninstallContext)"), 'Abmelden beim Deinstallieren');
 $check($adminJs === $read('src/Kit/Platform/Shopware/administration/mgd-kit.js'), 'Admin-JS = Kit-Seite');
 $entry = json_decode($read('src/Resources/public/administration/.vite/entrypoints.json'), true);
