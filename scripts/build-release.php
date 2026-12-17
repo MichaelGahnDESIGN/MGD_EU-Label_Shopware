@@ -10,7 +10,8 @@ require __DIR__ . '/../src/Update/ArchiveValidator.php';
 $root = dirname(__DIR__);
 // Diese Erweiterung liefert ihre Oberfläche ohne Administration- oder Theme-Build aus.
 foreach (['src/Resources/public/notice.js', 'src/Resources/public/notice.css',
-    'src/Resources/public/notices/legal-guarantee-de.svg', 'src/Resources/public/notices/legal-guarantee-en.svg'] as $asset) {
+    'src/Resources/public/notices/legal-guarantee-de.svg', 'src/Resources/public/notices/legal-guarantee-en.svg',
+    'src/Resources/mail/legal-guarantee-de.pdf', 'src/Resources/mail/legal-guarantee-en.pdf'] as $asset) {
     if (!is_file($root . '/' . $asset) || filesize($root . '/' . $asset) === 0) {
         throw new RuntimeException('Eine erforderliche fertige Oberflächendatei fehlt.');
     }

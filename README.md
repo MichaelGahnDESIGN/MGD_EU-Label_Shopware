@@ -37,7 +37,7 @@ Verwende das Release-Asset **MgdEuLabel.zip**, nicht GitHubs automatisch erzeugt
 - GitHub-Release-Prüfung und kontrollierte Paketvorbereitung; das eigentliche Update bleibt bei Shopware.
 - Keine Kundendatenbank, Tracking-Cookies oder externen Bildabrufe im normalen Shop-Aufruf.
 
-**Noch nicht enthalten:** Produktbezogene GARAN-Labels, Garantiebedingungen pro Artikel, Elektrogeräte-Rückgabe-Labels, Bestellmail-Anhänge und weitere Sprachdateien. Die Architektur trennt diese künftigen Module vom allgemeinen Hinweis. Siehe [Erweiterungsmodell](docs/wiki/Erweiterungsmodell.md).
+**Noch nicht enthalten:** Produktbezogene GARAN-Labels, Garantiebedingungen pro Artikel, Elektrogeräte-Rückgabe-Labels und weitere Sprachdateien. Die Architektur trennt diese künftigen Module vom allgemeinen Hinweis. Siehe [Erweiterungsmodell](docs/wiki/Erweiterungsmodell.md).
 
 ## Rechtliche Einordnung
 
@@ -45,7 +45,7 @@ Gesetzliche Gewährleistung ist nicht gleich freiwillige Herstellergarantie. Das
 
 Die [EU-Durchführungsverordnung 2025/1960](https://eur-lex.europa.eu/eli/reg_impl/2025/1960/oj/deu) legt Motiv und Inhalt fest. Die [praktischen Leitlinien der Kommission, April 2026](https://commission.europa.eu/publications/practical-guidelines-and-high-resolution-vector-files-eu-notice-and-label-product-guarantees_en), Abschnitt 2.3, zeigen klickbare Anzeigen im Katalog, Kopfbereich und Checkout als Beispiele. Der vollständige Hinweis muss lesbar erscheinen; eine erreichbare Seite allein beweist noch keine hinreichend hervorgehobene Platzierung.
 
-**Ein Footer-Link allein ist keine Zusage rechtlicher Konformität.** Prüfe Platzierung, Lesbarkeit, Sprache und weitere Informationen mit deiner Rechtsberatung. Bestellbestätigung und nationale Vorschriften sind gesondert zu betrachten. Das Plugin verändert keine Bestellmails. Die Leitlinien selbst sind keine verbindliche gerichtliche Auslegung.
+**Ein Footer-Link allein ist keine Zusage rechtlicher Konformität.** Prüfe Platzierung, Lesbarkeit, Sprache und weitere Informationen mit deiner Rechtsberatung. Bestellbestätigung und nationale Vorschriften sind gesondert zu betrachten. Ab Version 2.6.0 kannst du die offizielle Gewährleistungsinformation der Bestellbestätigung als PDF beilegen. Die Leitlinien selbst sind keine verbindliche gerichtliche Auslegung.
 
 Originalgrafiken werden nicht beschnitten, umgefärbt oder mit Werbung überlagert. Online wird nur die farbige Version verwendet. Gestaltungseinstellungen betreffen die Einbindung, nicht den festgelegten Bildinhalt.
 
@@ -105,6 +105,14 @@ Werte liegen unter `MgdEuLabel.config.*`. Die Verkaufskanal-Vererbung folgt Shop
 Deutsch bleibt auch in anderssprachigen Verkaufskanälen Standard. Ein vorhandener alter Wert `auto` verhält sich ab 1.1.3 ebenfalls deutsch. Nur `en` zeigt die englische Originaldatei. **Das ersetzt nicht die erforderliche Landessprache.** Vor Freigabe weiterer Sprachmärkte müssen deren offizielle Motive ergänzt werden.
 
 Anzeigeorte nach dem Speichern im Shop prüfen. Proxy-/CDN-/Shopware-Caches können ältere Seiten ausliefern. Die Lightbox öffnet sich nicht ungefragt und blockiert keinen Einkauf.
+
+## PDF für Bestellbestätigungen
+
+Aktiviere in der Plugin-Konfiguration für den gewünschten Verkaufskanal unter **Bestellbestätigung** den Schalter **EU-Gewährleistungsinformation als PDF anhängen**. Er ist standardmäßig aus. Bestellungen über den Shopware-Flow „Bestellung eingegangen“ erhalten mit einer Bestellbestätigungsvorlage den farbigen EU-Hinweis in der eingestellten Grafiksprache (Deutsch oder Englisch). Ein Satz im HTML- und Klartextteil weist auf den Anhang hin. Die gespeicherte Shopware-Vorlage kann weiter normal bearbeitet werden.
+
+Die Shopware-Vorschau rendert die gespeicherte Vorlage und führt den Bestell-Flow nicht aus. Zum Prüfen des Anhangs eignet sich ein isolierter Test mit unterbundenem Mailtransport. Falls du der Vorlage das gleiche PDF bereits manuell zugewiesen hast, prüfe die Anhänge auf eine doppelte Beilage.
+
+[PDF-Originale der Europäischen Kommission](https://commission.europa.eu/publications/practical-guidelines-and-high-resolution-vector-files-eu-notice-and-label-product-guarantees_en)
 
 ## GitHub-Updates im Shopware-Backend
 

@@ -10,6 +10,11 @@
       <argument type="service" id="Shopware\Core\System\SystemConfig\SystemConfigService"/><argument type="service" id="Mgd\EuLabel\Configuration\NoticeConfig"/>
       <tag name="twig.extension"/>
     </service>
+    <service id="Mgd\EuLabel\Mail\OrderConfirmationNotice">
+      <argument type="service" id="Shopware\Core\System\SystemConfig\SystemConfigService"/>
+      <argument type="service" id="mail_template_type.repository"/>
+      <tag name="kernel.event_subscriber"/>
+    </service>
     <!-- alter GitHub-Updater (Update-Controller, Task, Download-Teile) nicht mehr angemeldet, Dateien löschen in der Endversion -->
   </services>
 </container>

@@ -20,7 +20,7 @@ Nicht beschneiden, umgestalten, übersetzen, umfärben, strecken, mit Werbung er
 
 ## Weitere Pflichten
 
-Die Leitlinien erwähnen auch die Aufnahme in die Bestellbestätigung. Diese Version verändert bewusst keine Bestellmails. Prüfe deshalb gesondert Vertragsbestätigung, nationale Umsetzung, Sprache und tatsächliche Pflichten für Sortiment und Absatzländer.
+Die Leitlinien erwähnen auch die Aufnahme in die Bestellbestätigung. Ab Version 2.6.0 kann der farbige EU-Hinweis über die Plugin-Konfiguration als PDF zur Bestellbestätigung hinzugefügt werden. Prüfe gesondert Vertragsbestätigung, nationale Umsetzung, Sprache und tatsächliche Pflichten für Sortiment und Absatzländer.
 
 ## Primärquellen
 

@@ -40,6 +40,17 @@ function archive(array $entries): string
 }
 
 $tests = [];
+$tests['PDF-Beilagen: nur die dokumentierten Dateien sind im Release erlaubt'] = static function (): void {
+    $directory = __DIR__ . '/../src/Resources/mail';
+    $sources = json_decode((string) file_get_contents($directory . '/sources.json'), true, 32, JSON_THROW_ON_ERROR);
+    foreach (['legal-guarantee-de.pdf', 'legal-guarantee-en.pdf'] as $name) {
+        $path = $directory . '/' . $name;
+        check(is_file($path) && str_starts_with((string) file_get_contents($path), '%PDF-'), 'PDF fehlt oder ist ungültig');
+        check(hash_file('sha256', $path) === $sources['files'][$name]['sha256'], 'PDF weicht vom dokumentierten Original ab');
+        check(Mgd\EuLabel\Update\ArchiveValidator::allowedPath('MgdEuLabel/src/Resources/mail/' . $name), 'Beilage fehlt im Release');
+    }
+    check(!Mgd\EuLabel\Update\ArchiveValidator::allowedPath('MgdEuLabel/src/Resources/mail/other.pdf'), 'Fremder PDF-Pfad soll gesperrt bleiben');
+};
 $tests['Konfiguration: sichere Standardwerte und sprachliche Rückfälle'] = static function (): void {
     check(class_exists(Mgd\EuLabel\Configuration\NoticeConfig::class), 'Konfigurations-Normalizer fehlt');
     $config = new Mgd\EuLabel\Configuration\NoticeConfig();

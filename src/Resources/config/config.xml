@@ -67,6 +67,18 @@
     </input-field>
   </card>
   <card>
+    <title lang="de-DE">Bestellbestätigung</title>
+    <title lang="en-GB">Order confirmation</title>
+    <input-field type="bool">
+      <name>orderConfirmationAttachment</name>
+      <label lang="de-DE">EU-Gewährleistungsinformation als PDF anhängen</label>
+      <label lang="en-GB">Attach the EU legal guarantee notice as a PDF</label>
+      <defaultValue>false</defaultValue>
+      <helpText lang="de-DE">Ergänzt die Bestellbestätigung in der eingestellten Grafiksprache. Die gespeicherte E-Mail-Vorlage bleibt unverändert.</helpText>
+      <helpText lang="en-GB">Adds the notice in the configured artwork language. The saved email template stays unchanged.</helpText>
+    </input-field>
+  </card>
+  <card>
     <title lang="de-DE">GitHub-Updates</title>
     <title lang="en-GB">GitHub updates</title>
     <input-field type="bool">

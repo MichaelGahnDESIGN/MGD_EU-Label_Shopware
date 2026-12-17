@@ -1,5 +1,9 @@
 # Änderungen
 
+## [2.6.0] - 2026-12-18
+
+- Die Bestellbestätigung kann pro Verkaufskanal den offiziellen farbigen EU-Hinweis als PDF in Deutsch oder Englisch enthalten. Ein Hinweis im HTML- und Klartextteil kündigt den Anhang an. Die Option ist bei bestehenden und neuen Installationen zunächst ausgeschaltet.
+
 ## [2.5.9] - 2026-12-16
 
 - Neu: Einmal am Tag wird geprüft, ob die Dateien des Plugins noch dem Original entsprechen. Weicht etwas ab, bekommst du einen Hinweis im Admin und eine E-Mail. Es wird nichts abgeschaltet. Baukasten 1.32.0.

@@ -20,6 +20,10 @@ final class ArchiveValidator
         if (in_array($path, ['MgdEuLabel/composer.json', 'MgdEuLabel/LICENSE', 'MgdEuLabel/LICENSE.md'], true)) { return true; }
         if ($path === 'MgdEuLabel/' || $path === 'MgdEuLabel/src/') { return true; }
         if (!str_starts_with($path, 'MgdEuLabel/src/')) { return false; }
+        if (in_array($path, [
+            'MgdEuLabel/src/Resources/mail/legal-guarantee-de.pdf',
+            'MgdEuLabel/src/Resources/mail/legal-guarantee-en.pdf',
+        ], true)) { return true; }
         if (str_ends_with($path, '/')) { return true; }
         return (bool) preg_match('/\.(php|xml|twig|json|js|css|svg|png|jpe?g|webp)$/D', $path);
     }
