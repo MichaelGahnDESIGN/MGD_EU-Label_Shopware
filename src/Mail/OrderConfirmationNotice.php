@@ -54,7 +54,8 @@ final class OrderConfirmationNotice implements EventSubscriberInterface
         $english = $this->config->get(self::CONFIG . 'language', $channel) === 'en';
         $language = $english ? 'en' : 'de';
         $name = $english ? 'EU-Legal-Guarantee.pdf' : 'EU-Gewaehrleistung.pdf';
-        $attachments = $mail->get('attachments', []);
+        // Shopware kapselt gesetzte Listen als DataBag. all() liefert die Anhänge für den Maildienst als Array.
+        $attachments = $mail->all()['attachments'] ?? [];
         if (!is_array($attachments)) {
             return;
         }

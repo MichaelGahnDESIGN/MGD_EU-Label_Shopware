@@ -1,5 +1,9 @@
 # Änderungen
 
+## [2.6.1] - 2026-12-18
+
+- Der EU-PDF-Anhang wird auch ergänzt, wenn eine andere Erweiterung bereits Anhänge im selben Mail-Datenpaket hinterlegt hat.
+
 ## [2.6.0] - 2026-12-18
 
 - Die Bestellbestätigung kann pro Verkaufskanal den offiziellen farbigen EU-Hinweis als PDF in Deutsch oder Englisch enthalten. Ein Hinweis im HTML- und Klartextteil kündigt den Anhang an. Die Option ist bei bestehenden und neuen Installationen zunächst ausgeschaltet.
