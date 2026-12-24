@@ -1,5 +1,9 @@
 # Änderungen
 
+## [2.6.2] - 2026-12-24
+
+- Baukasten 1.33.0: Die freiwillige Integritätsmeldung sendet nur noch einen Gesamt-Wert der Programmdateien (keine Dateinamen). Neu: Hinweise zu Lizenz und Diensten (MGD-HINWEISE.md). Dein Plugin läuft wie bisher ohne Konto weiter.
+
 ## [2.6.1] - 2026-12-18
 
 - Der EU-PDF-Anhang wird auch ergänzt, wenn eine andere Erweiterung bereits Anhänge im selben Mail-Datenpaket hinterlegt hat.
