@@ -190,7 +190,7 @@ Nach dem Update Assets installieren und Shopware-/Theme- sowie gegebenenfalls CD
 
 ## Admin-Seite und Updates (ab 1.3.0)
 
-Im Shopware-Admin gibt es unter **Einstellungen > Erweiterungen > MGD EU Label** eine Seite mit Info, Updates (Knopf „Jetzt aktualisieren“), Weitere Plugins und dem Schalter „Installation melden“. Nach einem Update auf dem Server zuerst `bin/console cache:clear`, dann `bin/console scheduled-task:register`. Der alte GitHub-Updater ist abgemeldet und fliegt in der Endversion raus.
+Im Shopware-Admin gibt es unter **Einstellungen > Erweiterungen > MGD EU Label** eine Seite mit Info, Updates (Knopf „Jetzt aktualisieren“), Weitere Plugins und dem Schalter „Automatische Updates“. Nach einem Update auf dem Server zuerst `bin/console cache:clear`, dann `bin/console scheduled-task:register`. Der alte GitHub-Updater ist abgemeldet und fliegt in der Endversion raus.
 
 ## Fertiges Upload-Paket ab 1.2.1
 
